@@ -18,7 +18,7 @@
   },
   "finding_counts": {},
   "finding_total": 0,
-  "inventory_fingerprint": "8aeea262715863a5e2ed27c719324f7aead57f947b3f7652256b658fc1614a97",
+  "inventory_fingerprint": "6664da25cd43354b86589142e9eff4b58ee8509d37300770a1307a1b2e12845b",
   "evidence_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "files": [
     {
@@ -159,7 +159,7 @@
       "role": "config",
       "purpose": "machine-readable configuration",
       "certainty": "rule",
-      "blob": "f1ae3d8c4ef23d197f37b0133ac0aa2324078bd7"
+      "blob": "fd630b05b87f5281668e1ace7c2ca1f6c38c1ece"
     },
     {
       "path": "migration/START.json",
