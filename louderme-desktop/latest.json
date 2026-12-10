@@ -3,10 +3,10 @@
   "product": "LouderMe Desktop",
   "platform": "windows-x64",
   "channel": "stable",
-  "versionName": "0.1.21",
-  "installerUrl": "https://github.com/michels-lab/LouderME-Releases/releases/download/louderme-android-v0.1.15-desktop-v0.1.21/LouderMe-Setup-v0.1.21.exe",
-  "installerSha256": "636010b73b8a3fbcd89978ed8a3162b20e8b3307a6965dcf6459ce6c889d5789",
-  "portableUrl": "https://github.com/michels-lab/LouderME-Releases/releases/download/louderme-android-v0.1.15-desktop-v0.1.21/LouderMe-Portable-v0.1.21.exe",
-  "portableSha256": "dfec5625c71e77b32f936be6a2445113950f67440d0f30854167fd711df6ee3a",
-  "releaseUrl": "https://github.com/michels-lab/LouderME-Releases/releases/tag/louderme-android-v0.1.15-desktop-v0.1.21"
+  "versionName": "0.1.22",
+  "installerUrl": "https://github.com/michels-lab/LouderME-Releases/releases/download/louderme-android-v0.1.15-desktop-v0.1.22/LouderMe-Setup-v0.1.22.exe",
+  "installerSha256": "f215e650429b4956c1e3205d738c337b5a4d9db8b5a8168f2ac84ba18eb1783e",
+  "portableUrl": "https://github.com/michels-lab/LouderME-Releases/releases/download/louderme-android-v0.1.15-desktop-v0.1.22/LouderMe-Portable-v0.1.22.exe",
+  "portableSha256": "4f09a1b7fee70033ac727e51ca9334ce4a04cc9e4dbe4ab7f88fc35b6c2f53fb",
+  "releaseUrl": "https://github.com/michels-lab/LouderME-Releases/releases/tag/louderme-android-v0.1.15-desktop-v0.1.22"
 }
