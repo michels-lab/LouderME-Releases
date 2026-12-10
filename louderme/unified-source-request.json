@@ -1,7 +1,7 @@
 {
   "android_version": "0.1.15",
   "android_version_code": 16,
-  "windows_version": "0.1.21",
+  "windows_version": "0.1.22",
   "source_sha": "56d9340b9c856ade36a1c3b423e815953ed4fa88",
-  "windows_source_sha": "636cabe68b4840ff88836decb3fa01fedf5f8075"
+  "windows_source_sha": "014e45e904b9c92752a7b98d5beb498bc57d562d"
 }
